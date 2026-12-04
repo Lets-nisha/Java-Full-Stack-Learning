@@ -459,6 +459,10 @@ footer li:hover {
 /* ---------------- Responsive Media Queries ---------------- */
 
 @media (max-width: 768px) {
+
+  .book .menuicon {
+  display: block;
+}
   .menuicon,
   .closeicon {
     display: unset;
