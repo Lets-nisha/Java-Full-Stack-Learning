@@ -20,16 +20,15 @@
       <div class="menu">
         <div id="menu">
           <div class="menu-inner">
-            <a href="#" class="closeicon">&#x2715;</a>
-
+           <a href="#" class="closeicon" onclick="closeMenu(event)">&#x2715;</a>
             <ul>
-              <li>Home</li>
-              <li>About Us</li>
-              <li>Categories</li>
-              <li>Menu</li>
-              <li>Blog</li>
-              <li>Contact Us</li>
-            </ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#categories">Menu</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#footer">Contact Us</a></li>
+              </ul>
 
           </div>
         </div>
@@ -37,9 +36,9 @@
 
       <div class="book">
         <ul>
-          <li><a href="#">Book a Table</a></li>
-          <li><a href="#menu" class="menuicon">&#9776;</a></li>
-        </ul>
+            <li><a href="#" class="btn-pulse">Book a Table</a></li>
+            <a href="#menu" class="menuicon" onclick="openMenu(event)">&#9776;</a>
+          </ul>
       </div>
 
       </div>
@@ -47,187 +46,226 @@
 
     </header>
 
-    <div class="w-100">
+    <div class="w-100 hero-wrapper">
       <img src="images/slider.jpg" class="slider" alt="">
     </div>
 
-    <div class="container">
+   <div class="container">
       <div class="banner">
-        <img src="images/banner-1.jpg" class="w-100" alt="">
-        <img src="images/banner-2.jpg" class="w-100" alt="">
-
+        <div class="banner-box">
+          <img src="images/banner-1.jpg" class="w-100" alt="" />
+        </div>
+        <div class="banner-box">
+          <img src="images/banner-2.jpg" class="w-100" alt="" />
+        </div>
       </div>
     </div>
 
     <div class="container" id="categories">
-      <h2 class="heading">Most Ordered <span>Food Menu</span></h2>
-      <p class="subhead">Top Picks from Our Customers...</p>
+      <h2 class="heading reveal">Most Ordered <span>Food Menu</span></h2>
+      <p class="subhead reveal">Top Picks from Our Customers...</p>
 
       <div class="product">
 
-        <div class="pro">
-          <img src="images/p-1.jpg" class="w-100" alt="">
+        <div class="pro reveal">
+          <div class="pro-img"><img src="images/p-1.jpg" class="w-100" alt="" /></div>
           <h6>Product Name Here</h6>
           <p><b>$19.99</b> <strike>$10.99</strike></p>
           <a href="#">Order Now</a>
         </div>
 
-        <div class="pro">
-          <img src="images/p-2.jpg" class="w-100" alt="">
+        <div class="pro reveal">
+          <div class="pro-img"><img src="images/p-2.jpg" class="w-100" alt="" /></div>
           <h6>Product Name Here</h6>
           <p><b>$19.99</b> <strike>$10.99</strike></p>
           <a href="#">Order Now</a>
         </div>
 
-        <div class="pro">
-          <img src="images/p-3.jpg" class="w-100" alt="">
+        <div class="pro reveal">
+          <div class="pro-img"><img src="images/p-3.jpg" class="w-100" alt="" /></div>
           <h6>Product Name Here</h6>
           <p><b>$19.99</b> <strike>$10.99</strike></p>
           <a href="#">Order Now</a>
         </div>
 
-        <div class="pro">
-          <img src="images/p-4.jpg" class="w-100" alt="">
+        <div class="pro reveal">
+          <div class="pro-img"><img src="images/p-4.jpg" class="w-100" alt="" /></div>
           <h6>Product Name Here</h6>
           <p><b>$19.99</b> <strike>$10.99</strike></p>
           <a href="#">Order Now</a>
         </div>
 
-        <div class="pro">
-          <img src="images/p-5.jpg" class="w-100" alt="">
+         <div class="pro reveal">
+          <div class="pro-img"><img src="images/p-5.jpg" class="w-100" alt="" /></div>
           <h6>Product Name Here</h6>
           <p><b>$19.99</b> <strike>$10.99</strike></p>
           <a href="#">Order Now</a>
         </div>
 
-        <div class="pro">
-          <img src="images/p-6.jpg" class="w-100" alt="">
+         <div class="pro reveal">
+          <div class="pro-img"><img src="images/p-6.jpg" class="w-100" alt="" /></div>
           <h6>Product Name Here</h6>
           <p><b>$19.99</b> <strike>$10.99</strike></p>
           <a href="#">Order Now</a>
         </div>
 
-        <div class="pro">
-          <img src="images/p-7.jpg" class="w-100" alt="">
+         <div class="pro reveal">
+          <div class="pro-img"><img src="images/p-7.jpg" class="w-100" alt="" /></div>
           <h6>Product Name Here</h6>
           <p><b>$19.99</b> <strike>$10.99</strike></p>
           <a href="#">Order Now</a>
         </div>
 
-        <div class="pro">
-          <img src="images/p-8.jpg" class="w-100" alt="">
+        <div class="pro reveal">
+          <div class="pro-img"><img src="images/p-8.jpg" class="w-100" alt="" /></div>
           <h6>Product Name Here</h6>
           <p><b>$19.99</b> <strike>$10.99</strike></p>
           <a href="#">Order Now</a>
         </div>
 
-        <div class="pro">
-          <img src="images/p-9.jpg" class="w-100" alt="">
+         <div class="pro reveal">
+          <div class="pro-img"><img src="images/p-9.jpg" class="w-100" alt="" /></div>
           <h6>Product Name Here</h6>
           <p><b>$19.99</b> <strike>$10.99</strike></p>
           <a href="#">Order Now</a>
         </div>
 
-        <div class="pro">
-          <img src="images/p-10.jpg" class="w-100" alt="">
+        <div class="pro reveal">
+          <div class="pro-img"><img src="images/p-10.jpg" class="w-100" alt="" /></div>
           <h6>Product Name Here</h6>
           <p><b>$19.99</b> <strike>$10.99</strike></p>
           <a href="#">Order Now</a>
         </div>
 
-        <div class="pro">
-          <img src="images/p-11.jpg" class="w-100" alt="">
+         <div class="pro reveal">
+          <div class="pro-img"><img src="images/p-11.jpg" class="w-100" alt="" /></div>
           <h6>Product Name Here</h6>
           <p><b>$19.99</b> <strike>$10.99</strike></p>
           <a href="#">Order Now</a>
         </div>
 
-        <div class="pro">
-          <img src="images/p-12.jpg" class="w-100" alt="">
+         <div class="pro reveal">
+          <div class="pro-img"><img src="images/p-12.jpg" class="w-100" alt="" /></div>
           <h6>Product Name Here</h6>
           <p><b>$19.99</b> <strike>$10.99</strike></p>
           <a href="#">Order Now</a>
         </div>
+
     </div>
 
     </div>
 
-
-    <div class="w-100 ads-sec">
+   <div class="w-100 ads-sec">
       <div class="container">
         <div class="ads">
-          <img src="images/scooter.png" class="w-100" alt="">
-          <div>
+          <img src="images/scooter.png" class="w-100 scooter-anim" alt="" />
+          <div class="ads-content reveal">
             <i>On Call Delivery</i>
-            <h2><span>Hot Delicious</span><br>Pizza</h2>
+            <h2><span>Hot Delicious</span><br />Pizza</h2>
             <h3>Top Italian pizza at your home</h3>
-            <p>Home Delivery Only In <span>20 Mintue</span></p>
-            <a href="#">Call Now</a>
+            <p>Home Delivery Only In <span>20 Minute</span></p>
+            <a href="#" class="call-btn">Call Now</a>
           </div>
         </div>
       </div>
     </div>
 
- <footer>
-  <div class="container">
-    <div class="foot">
-      <div class="col-foot">
-        <h2>About Us</h2>
-            <p>If you are going to Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo expedita eos nobis facilis ipsa velit, consectetur dolorem ipsum iste obcaecati.</p>
+    <footer id="footer">
+      <div class="container">
+        <div class="foot">
+          <div class="col-foot">
+            <h2>About Us</h2>
+            <p>
+              If you are going to Lorem ipsum dolor sit amet consectetur
+              adipisicing elit. Nemo expedita eos nobis facilis ipsa velit,
+              consectetur dolorem ipsum iste obcaecati.
+            </p>
+          </div>
+
+          <div class="col-foot">
+            <h2>Quick Links</h2>
+
+            <ul>
+              <li>Home</li>
+              <li>Cart</li>
+              <li>About Us</li>
+              <li>Menu</li>
+              <li>Category</li>
+              <li>Blog</li>
+              <li>Shop Now</li>
+              <li>Contact Us</li>
+            </ul>
+          </div>
+
+          <div class="col-foot">
+            <h2>Opening Timing</h2>
+            <table>
+              <tr>
+                <td>Mon-Fri.....</td>
+                <td>10:00 AM - 10:00 PM</td>
+              </tr>
+
+              <tr>
+                <td>Saturday.....</td>
+                <td>10:00 AM - 8:00 PM</td>
+              </tr>
+
+              <tr>
+                <td>Sunday.....</td>
+                <td>Holiday</td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="col-foot">
+            <h2>Contact Us</h2>
+
+            <ul class="contactus">
+              <li>
+                Noida Sector 15 road North-east,<br />
+                Delhi, India 462001
+              </li>
+              <li>petpuja@restaurant.com</li>
+              <li>+91 123 456 7890</li>
+            </ul>
+          </div>
+        </div>
       </div>
-      
-      <div class="col-foot">
-        <h2>Quick Links</h2>
+    </footer>
 
-        <ul>
-          <li>Home</li>
-          <li>Cart</li>
-          <li>About Us</li>
-          <li>Menu</li>
-          <li>Category</li>
-          <li>Blog</li>
-          <li>Shop Now</li>
-          <li>Contact Us</li>
-        </ul>
-      </div>
+      <script>
+        const mobileMenu = document.getElementById("menu");
 
-      <div class="col-foot">
-        <h2>Opening Timing</h2>
-        <table>
+            function openMenu(e) {
+              if (e) e.preventDefault();
+              if (mobileMenu) {
+                mobileMenu.classList.add("is-open");
+              }
+            }
 
-          <tr>
-            <td>Mon-Fri.....</td>
-            <td>10:00 AM - 10:00 PM</td>
-          </tr>
+            function closeMenu(e) {
+              if (e) e.preventDefault();
+              if (mobileMenu) {
+                mobileMenu.classList.remove("is-open");
+              }
+            }
 
-            <tr>
-            <td>Saturday.....</td>
-            <td>10:00 AM - 8:00 PM</td>
-          </tr>
-
-            <tr>
-            <td>Sunday.....</td>
-            <td>Holiday</td>
-          </tr>
-
-        </table>
-      </div>
-
-      <div  class="col-foot">
-        <h2>Contact Us</h2>
-
-        <ul class="contactus">
-          <li>Noida Sector 15 road North-east,<br> Delhi, India 462001 </li>
-          <li>petpuja@restaurant.com</li>
-          <li>+91 123 456 7890</li>
-
-        </ul>
-
-      </div>
-    </div>
-  </div>
- </footer>
-
+        const revealElements = document.querySelectorAll(".reveal");
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry, idx) => {
+              if (entry.isIntersecting) {
+                setTimeout(() => {
+                  entry.target.classList.add("active");
+                }, (idx % 4) * 100);
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12 }
+        );
+        revealElements.forEach((el) => observer.observe(el));
+      </script>
 
 
 
