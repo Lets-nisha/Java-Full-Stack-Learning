@@ -25,7 +25,6 @@ app.post("/users", (req, res) => {
   //sinle iske liye express.json() allw
   console.log(req.body);
   res.send("Request Received...!!");
-  
 });
 
 // app.post("/users", express.json(), (req, res) => {
