@@ -49,22 +49,51 @@ app.use(express.json());
 
 // ----------------------------------------------------------------
 
-app.use((req, res, next) => {
-  if (!req.query.age) {
-    res.send("age must not 18 ");
-  } else if (req.query.age < 18) {
-    res.send("age must be > 18 ");
-  } else {
-    next();
-  }
-});
+// app.use((req, res, next) => {
+//   if (!req.query.age) {
+//     res.send("age must not 18 ");
+//   } else if (req.query.age < 18) {
+//     res.send("age must be > 18 ");
+//   } else {
+//     next();
+//   }
+// });
+
+// --------------------------------chexk authentication route--------------------------------
+
+// let auth = (req, res, next) => {
+//   let authentication = false;
+//   if (authentication == true) {
+//     res.send("authentication true");
+//     next();
+//   } else {
+//     res.status(401).send("Unauthorized User");
+//   }
+// };
+
+// app.get("/about", auth, (req, res) => {
+//   res.send("welcome to about...!!");
+// });
+
+// -----------------------------checkRequest-----------------------------------
+
+// const checkRequest = (req, res, next) => {
+//   console.log("Request method : ", req.method);
+//   console.log("request URL : ", req.url);
+//   next();
+// };
+
+// app.use(checkRequest);
+
+// ----------------------------------------------------------------
+
 
 app.get("/about", (req, res) => {
   res.send("welcome to about...!!");
 });
 
-app.get("/hyee", (req, res) => {
-  res.send("welcome to about...!!");
+app.post("/user", (req, res) => {
+  res.send("welcome to user route...!!");
 });
 
 let PORT = 4000;
