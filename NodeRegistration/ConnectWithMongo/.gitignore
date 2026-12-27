@@ -1,0 +1,11 @@
+# Dependencies (yeh folder bahut bada hota hai, isse GitHub par nahi bhejte)
+node_modules/
+
+# Environment variables (passwords aur API keys ko safe rakhne ke liye)
+.env
+.env.local
+
+# Logs aur system files
+npm-debug.log*
+.DS_Store
+Thumbs.db
